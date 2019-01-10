@@ -129,7 +129,13 @@ https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-38d.pdf#11
 		POLYVAL(H, X_1, ..., X_n) =
 		   ByteReverse(GHASH(mulX_GHASH(ByteReverse(H)), ByteReverse(X_1), ...,
 		   ByteReverse(X_n))) 	    
+                
+                maybe...
+
+		POLYVAL(H, X_1, ..., X_n) =
+		   ByteReverse(GHASH(mulX_GHASH(ByteReverse(H)), (X_1), ...,
+		   (X_n)))
 					
-					dot(a,b) = bin2hex($GHASH);
+		dot(a,b) = bin2hex($GHASH);
 				
 
